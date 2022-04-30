@@ -1,0 +1,3 @@
+From Wikipedia, the free encyclopedia
+
+Brooks-Scanlon Lumber Company was a lumber products company with large sawmills and significant land holdings in Minnesota, Florida, British Columbia, and Central Oregon. The company was formed in 1901 with its headquarters in Minneapolis, Minnesota. Beginning in 1915, its main lumber production facility was in Bend, Oregon. For many years, its Bend sawmill was one of the largest lumber producers in the world. In 1969, the company created Brooks Resources to broaden its business base beyond timber production. Brooks-Scanlon's Bend sawmill was closed in 1994. Today, Brooks Resources is the only vestige of the company that is still in business.
